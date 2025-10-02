@@ -1,0 +1,4 @@
+.field{display:flex;flex-direction:column;gap:.25rem;margin:.5rem 0}
+.label{font-weight:600}
+.input{padding:.5rem .75rem;border:1px solid #888;border-radius:.375rem}
+.error{color:#dc3545;font-size:.9rem}
